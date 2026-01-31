@@ -1,0 +1,101 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+body {
+  background-color: cadetblue;
+  color: #fff;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: xx-large;
+  font-weight: bolder;
+}
+
+.input-container {
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 50px;
+}
+
+.timer-button {
+  background: #312f2f;
+  color: #c2bbbb;
+  font-size: larger;
+  font-weight: 700;
+  outline: none;
+}
+
+.timer-box-start {
+  background-color: #fff;
+  width: 100px;
+  height: 50px;
+  padding: 15px;
+  color: black;
+  font-size: x-large;
+  font-weight: 500;
+  border-radius: 15px;
+  border: #fff;
+  outline: none;
+}
+
+.timer-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 100px;
+  font-weight: bolder;
+  cursor: pointer;
+}
+
+.action-box {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
